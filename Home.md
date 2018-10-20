@@ -8,7 +8,9 @@ The users could review the recipes made by other users.
 ### Why i made this:
 * learn how to develop responsive website using modern tools and implement designs to actual development
 * learn how to plan projects
-* use Laravel and PHP for backend development and Angular 2+ for front end development
+* use Angular 2+ for front end development
 * make responsive website that can be shown in any screen
 * optimize website backend and frontend
 * Create Single Page Websites
+
+note: this is only a front-end of the website the back end is at 
